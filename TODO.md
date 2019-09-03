@@ -1,0 +1,2 @@
+- editions page needs photos
+- macOS grid/arc debugging guide with FTDI/serialosc
