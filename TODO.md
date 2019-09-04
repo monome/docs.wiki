@@ -1,2 +1,3 @@
+- monome.org/help (forms with conditional logic / decision tree)
 - editions page needs photos
 - macOS grid/arc debugging guide with FTDI/serialosc
