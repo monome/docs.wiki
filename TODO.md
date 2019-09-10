@@ -1,3 +1,4 @@
 - monome.org/help (forms with conditional logic / decision tree)
 - editions page needs photos
 - macOS grid/arc debugging guide with FTDI/serialosc
+- https://monome.org/docs/norns/#gathering : add info about removing `-master` from filename of GitHub-downloaded apps
