@@ -2,3 +2,4 @@
 - editions page needs photos
 - macOS grid/arc debugging guide with FTDI/serialosc
 - https://monome.org/docs/norns/#gathering : add info about removing `-master` from filename of GitHub-downloaded apps
+- revisit ansible docs to provide small video demos of various kria params. it's a lot of text to parse through.
