@@ -33,7 +33,7 @@ Browse the [Library](https://llllllll.co/c/library) for any projects tagged `nor
 
 2. Locate (and un-zip) the folder and remove the `-master` from it's name. eg. If you download [Reels](https://llllllll.co/t/reels/21030), the folder will be named `reels-master`. Please rename it to `reels`. do this for any application you download.
 
-3. Connect your norns to the same wifi network as your computer. [Having wifi trouble?](https://github.com/monome/docs/wiki/norns:-distilled-help#wifi-troubleshooting)
+3. Connect your norns to the same wifi network as your computer or [turn norns into a hotspot](https://monome.org/docs/norns/#connect). [Having wifi trouble?](https://github.com/monome/docs/wiki/norns:-distilled-help#wifi-troubleshooting)
 
 4. Sharing files between norns and your computer is best achieved through SFTP. See [this guide](https://monome.org/docs/norns/sftp/) for a full walkthrough.
 
