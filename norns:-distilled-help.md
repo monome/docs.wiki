@@ -38,10 +38,10 @@ Browse the [Library](https://llllllll.co/c/library) for any projects tagged `nor
 4. Sharing files between norns and your computer is best achieved through SFTP. See [this guide](https://monome.org/docs/norns/sftp/) for a full walkthrough.
 
 5. Once you connect your norns to your computer through SFTP, expand the `dust` folder and drag the folder you renamed in step 2 right over the `code` folder in Cyberduck:
-<img src="https://github.com/monome/docs/blob/master/docs/norns/image/sftp_drag.png" width="600">
+<p align = "center"><img src="https://github.com/monome/docs/blob/master/docs/norns/image/sftp_drag.png" width="600" class="center"></p>
 
 If you a previously-installed version of the same app on your norns, Cyberduck will ask if you'd like to Overwrite. if you wish to replace the version on your norns with this new version, select Continue:
-<img src="https://github.com/monome/docs/blob/master/docs/norns/image/sftp_overwrite.png" width="600">
+<p align = "center"><img src="https://github.com/monome/docs/blob/master/docs/norns/image/sftp_overwrite.png" width="600"></p>
 
 6. You should now be able to load the app directly from the norns UI.
 
