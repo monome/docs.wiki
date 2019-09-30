@@ -29,19 +29,19 @@ If you are consistently unable to connect your norns to wifi through the ['Conne
 Browse the [Library](https://llllllll.co/c/library) for any projects tagged `norns`. Applications for norns are built and maintained through the lines community, so any questions/trouble with a specific project should be directed to its dedicated thread.
 
 ### How do I install/update an app onto my norns?
-1. Download the app you wish to install onto your computer by visiting the app's Library page and clicking the hyperlink under `Download`.
-- alternatively, you can visit the project's GitHub page and click the green `Clone or download` button, then select `Download ZIP`.
+1. Download the app you wish to install onto your computer by visiting the app's Library page and clicking the hyperlink under `Download`. Alternatively, you can visit the project's GitHub page and click the green `Clone or download` button, then select `Download ZIP`.
 
-2. Locate (and un-zip) the folder and remove the `-master` from it's name.
-- eg. if you download [Reels](https://llllllll.co/t/reels/21030), the folder will be named `reels-master`. please rename it to `reels`. do this for any application you download.
+2. Locate (and un-zip) the folder and remove the `-master` from it's name. eg. If you download [Reels](https://llllllll.co/t/reels/21030), the folder will be named `reels-master`. Please rename it to `reels`. do this for any application you download.
 
-3. Connect your norns to the same wifi network as your computer.
-- having wifi trouble? see the section above.
+3. Connect your norns to the same wifi network as your computer. [Having wifi trouble?](https://github.com/monome/docs/wiki/norns:-distilled-help#wifi-troubleshooting)
 
 4. Sharing files between norns and your computer is best achieved through SFTP. See [this guide](https://monome.org/docs/norns/sftp/) for a full walkthrough.
 
-5. Once you connect your norns to your computer through SFTP, expand the `dust` folder and drag the folder you renamed in step 2 right over the `code` folder in Cyberduck.
-- if you a previously-installed version of the same app on your norns, Cyberduck will ask if you'd like to Overwrite. if you wish to replace the version on your norns with this new version, select Continue.
+5. Once you connect your norns to your computer through SFTP, expand the `dust` folder and drag the folder you renamed in step 2 right over the `code` folder in Cyberduck:
+<img src="https://github.com/monome/docs/blob/master/docs/norns/image/sftp_drag.png" width="600">
+
+If you a previously-installed version of the same app on your norns, Cyberduck will ask if you'd like to Overwrite. if you wish to replace the version on your norns with this new version, select Continue:
+<img src="https://github.com/monome/docs/blob/master/docs/norns/image/sftp_overwrite.png" width="600">
 
 6. You should now be able to load the app directly from the norns UI.
 
