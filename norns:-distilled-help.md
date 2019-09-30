@@ -1,3 +1,8 @@
+## Table of Contents
+#### [WiFi Troubleshooting](https://github.com/monome/docs/wiki/norns:-distilled-help#wifi-troubleshooting)
+#### [Adding/Updating Apps](https://github.com/monome/docs/wiki/norns:-distilled-help#how-do-i-addupdate-apps-on-my-norns)
+#### [Other Tidbits](https://github.com/monome/docs/wiki/norns:-distilled-help#currently-uncategorized-tidbits)
+
 ## WiFi Troubleshooting
 _nb. if you are not actively using the wifi nub, it's best not to keep it plugged in. it uses a lot of power, draining both battery and system resources._
 
