@@ -1,3 +1,4 @@
+- monome.org/docs index page is very disorganized. many of top-level headings are for grid only. consider grouping topics by device.
 - monome.org/help (forms with conditional logic / decision tree)
 - editions page needs photos
 - macOS grid/arc debugging guide with FTDI/serialosc
