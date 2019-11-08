@@ -1,3 +1,5 @@
+can we do deeper nesting? eg. norns > help > wifi
+
 - `faq` feels sparse, so we should either fold it into an existing section or build it out (also, rename it to `scripting faq`)
 - `sftp` should point back to maiden at the start for users who stumble upon it, but deffo just need maiden instructions
 - with the new AWESOME tree structure, `project manager` (or at least `maiden`) should perhaps have its own section as it is the best way to manage apps
