@@ -1,3 +1,6 @@
+11/19/2019:
+- [ ] dust folder hierarchy can only go 10 folders deep with Cyberduck [source](https://llllllll.co/t/norns-help/14016/2097)
+
 11/16/2019:
 - [x] add info about replacement battery
 
