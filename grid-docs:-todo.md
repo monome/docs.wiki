@@ -5,7 +5,7 @@
 - [ ] create "grid + ..." branches on the left sidebar tree, each with its own compatibility chart
     - [ ] grid + norns
     - [ ] grid + computers (Max + serialosc stuff)
-        - [ ] `applications` list lives here
+        - [ ] [`applications`](https://monome.org/docs/grid/app/) list lives here
         - [ ] update Max info for Max 8
     - [ ] grid + modular
 - [ ] maintenance can hold care + disassembly + bus power upgrade
