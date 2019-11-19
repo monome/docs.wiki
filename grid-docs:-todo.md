@@ -12,3 +12,4 @@
 - [ ] maintenance can hold care + disassembly + bus power upgrade
    - [ ] update disassembly for newer editions
    - [ ] update care for newer editions
+- [ ] overpower warnings: perhaps live in a "technical" branch?
