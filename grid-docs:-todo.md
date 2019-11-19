@@ -1,11 +1,12 @@
 11/19/2019:
-- [ ] grid landing page doesn't need to replicate `applications`.
 - [ ] grid landing page should include a more artful statement, then lead into docs.
     - [ ] editions can live here
 - [ ] [serialosc docs](https://monome.org/docs/serialosc/setup/) should be its own branch of the left sidebar tree
 - [ ] create "grid + ..." branches on the left sidebar tree, each with its own compatibility chart
     - [ ] grid + norns
     - [ ] grid + computers (Max + serialosc stuff)
+        - [ ] `applications` list lives here
+        - [ ] update Max info for Max 8
     - [ ] grid + modular
 - [ ] maintenance can hold care + disassembly + bus power upgrade
    - [ ] update disassembly for newer editions
