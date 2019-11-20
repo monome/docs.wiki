@@ -1,5 +1,6 @@
 11/20/2019:
 - [ ] add redirect for https://monome.org/docs/grid/app/terms/ from http://monome.org/docs/app/terms/
+- [ ] add redirect for https://monome.org/docs/grid/app/sum from http://monome.org/docs/app/sum/
 
 11/19/2019:
 - [ ] grid landing page should include a more artful statement, then lead into docs.
