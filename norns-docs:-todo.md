@@ -1,3 +1,6 @@
+11/21/2019:
+- [ ] make sure that SFTP instructions are clear about where things should go (eg. dust/code/*folder*/**script**)
+
 11/19/2019:
 - [ ] dust folder hierarchy can only go 10 folders deep with Cyberduck [source](https://llllllll.co/t/norns-help/14016/2097)
 
