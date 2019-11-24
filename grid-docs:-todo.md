@@ -14,6 +14,7 @@
         - [x] [`applications`](https://monome.org/docs/grid/app/) list lives here
         - [x] update Max info for Max 8
         - [x] [serialosc docs](https://monome.org/docs/serialosc/setup/) lives here
+        - [x] [libraries](https://monome.org/docs/grid/libraries/) lives here
         - [ ] update / ensure relevance of grid studies
     - [ ] grid + modular
 - [ ] maintenance can hold care + disassembly + bus power upgrade
