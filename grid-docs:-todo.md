@@ -6,11 +6,11 @@
 - [ ] grid landing page should include a more artful statement, then lead into docs.
     - [ ] editions can live here
 - [ ] create "grid + ..." branches on the left sidebar tree, each with its own compatibility chart
-    - [ ] grid + norns
+    - [x] grid + norns
     - [ ] grid + computers (Max + serialosc stuff)
-        - [ ] [`applications`](https://monome.org/docs/grid/app/) list lives here
-        - [ ] update Max info for Max 8
-        - [ ] [serialosc docs](https://monome.org/docs/serialosc/setup/) lives here
+        - [x] [`applications`](https://monome.org/docs/grid/app/) list lives here
+        - [x] update Max info for Max 8
+        - [x] [serialosc docs](https://monome.org/docs/serialosc/setup/) lives here
         - [ ] update / ensure relevance of grid studies
     - [ ] grid + modular
 - [ ] maintenance can hold care + disassembly + bus power upgrade
