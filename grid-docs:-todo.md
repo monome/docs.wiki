@@ -1,3 +1,6 @@
+11/23/2019:
+- [ ] where does https://monome.org/docs/serialosc/osc/ go?
+
 11/20/2019:
 - [ ] add redirect for https://monome.org/docs/grid/app/terms/ from http://monome.org/docs/app/terms/
 - [ ] add redirect for https://monome.org/docs/grid/app/sum from http://monome.org/docs/app/sum/
