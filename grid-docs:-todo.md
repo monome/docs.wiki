@@ -1,10 +1,5 @@
-left-nav:
-
-- `grid` (leads to `index.md`)
-    - `+ norns` (leads to `grid-norns.md`. includes compatibility info and an app listing for grid+norns)
-    - `+ computer` (leads to `grid-computer.md`. includes serialosc info (with link to serialosc docs), app listing)
-        - `grid studies`
-    - `+ modular` (leads to `grid-modular.md`. includes compatibility info + power info)
+11/29/2019:
+- [ ] terms redirect (https://monome.org/docs/grid/app/terms/)
 
 11/23/2019:
 - [ ] where does https://monome.org/docs/serialosc/osc/ go?
