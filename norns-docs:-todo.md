@@ -1,6 +1,6 @@
 12/14/2019:
 
-more readable docs nav tree:
+### more readable docs nav tree
 
 norns
 - start (replaces play)
@@ -12,6 +12,9 @@ norns
      - reference
      - scripting faq
 - help
+
+### other stuff:
+- `sudo rm -rf /var/log/kern.log`
 
 11/21/2019:
 - [ ] make sure that SFTP instructions are clear about where things should go (eg. dust/code/*folder*/**script**)
