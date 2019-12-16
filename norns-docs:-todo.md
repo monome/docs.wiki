@@ -3,10 +3,12 @@
 ### more readable docs nav tree
 
 norns
-- start (replaces play)
-- projects + apps (apps breakout)
-- managing projects (replaces maiden)
-- managing data (webDAV + SFTP stuff)
+- play
+- apps
+- manage
+     - maiden
+     - webDAV
+     - SFTP
 - scripting
      - studies
      - reference
